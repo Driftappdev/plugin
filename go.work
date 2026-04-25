@@ -1,0 +1,13 @@
+go 1.23.0
+
+use (
+	./common
+	./distlock
+	./examples
+	./featureflag
+	./plugin
+	./policy
+	./ratelimit
+	./servicemesh
+	./workflow
+)
